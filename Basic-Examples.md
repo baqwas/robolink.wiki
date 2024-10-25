@@ -20,7 +20,7 @@ The steps are:
 
 ## Calibrate Color
 The script prepares a color dataset for the following colors:
-"green", "purple", "red", "lightblue", "blue", "yellow", "black", "white"
+<span style="color:green">green</span>, "purple", "red", "lightblue", "blue", "yellow", "black", "white"
 
 After the drone is paired, the drone does not take off. Instead, the user places the drone on a color tile for the program to collect sample data. At the moment, 500 samples of a single color are observed before requesting the user to place the drone on another color tile, whose name will appear in the output window of the IDE or the command line if the latter is being used. The color dataset is named `color_data`. It is used in subsequent color detection scripts.
 

@@ -18,22 +18,25 @@ The steps are:
 - Drone lands
 - Drone connection closed
 
-Calibrate Color
+## Calibrate Color
 The script prepares a color dataset for the following colors:
 "green", "purple", "red", "lightblue", "blue", "yellow", "black", "white"
 
-After the drone is paired, the drone does not take off. Instead, the user places the drone on a color tile for the program to collect sample data. At the moment, 500 samples of a single color are observed before requesting the user to place the drone on another color tile whose name will appear in the output window of the IDE or the command line if the latter is being used. The color dataset is named `color_data`. It is used in subsequent color detection scripts.
+After the drone is paired, the drone does not take off. Instead, the user places the drone on a color tile for the program to collect sample data. At the moment, 500 samples of a single color are observed before requesting the user to place the drone on another color tile, whose name will appear in the output window of the IDE or the command line if the latter is being used. The color dataset is named `color_data`. It is used in subsequent color detection scripts.
 
-Predict Color
+## Predict Color
+This script does not require the drone to take off. Instead, the user will place the drone on the available color tiles. The output window will display the detected color.
 
-Piano Color
+This script uses the dataset that was calibrated in the previous example. The script performs 500 detections with 0.5 seconds between dectections. Both these values can be changed in the script, if necessary.
 
-Roll & Pitch
+## Piano Color
 
-Yaw Throttle
+## Roll & Pitch
 
-Gyro Angles
+## Yaw Throttle
 
-Range Front
+## Gyro Angles
 
-Range Below
+## Range Front
+
+## Range Below

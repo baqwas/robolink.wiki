@@ -12,3 +12,9 @@ Pitch occurs when speed of the front and back rotors vary. To pitch forward, the
 # Yaw
 [image](https://learn.robolink.com/wp-content/uploads/2020/10/5-940x788.png)
 Yaw occurs when the speed of its clockwise and counter-clockwise spinning rotors vary. Faster spinning of the clockwise rotors while slowing down the counter-clockwise rotors results in a rightward yaw, and vice versa.
+# Other Factors
+The following factors affect the operation of drones, but are not applicable for the controlled indoor environment of the current case study:
+* Wind
+* Temperature
+* Rain
+* Visibility

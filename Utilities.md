@@ -6,7 +6,7 @@ The following scripts serve as test examples for the individual facets of flight
 _testPID.py_ 
 This script is a simple implementation of PID Control technique applied to maintain a stable hover altitude. The key points are:
 - Tuning the PID Gains:
-  The K_p, K_i, and K_d gains need to be tuned carefully to achieve stable and responsive control.
+  The K<sub>2</sub>_p, K_i, and K_d gains need to be tuned carefully to achieve stable and responsive control.
 - Time Step:
   The _delta_t_ parameter in the calculate_output method represents the time interval between control cycles. It is important to choose an appropriate value to ensure accurate control.
 - Saturation:

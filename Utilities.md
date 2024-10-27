@@ -6,23 +6,23 @@ The following scripts serve as test examples for the individual facets of flight
 _testPID.py_ 
 
 This script is a simple implementation of PID Control technique applied to maintain a stable hover altitude. The key points are:
-- Tuning the PID Gains:
+- _Tuning the PID Gains_:
   The K<sub>p</sub>, K<sub>i</sub>, and K<sub>d</sub> gains need to be tuned carefully to achieve stable and responsive control.
-- Time Step:
+- _Time Step_:
   The &Delta;t parameter in the calculate_output method represents the time interval between control cycles. It is important to choose an appropriate value to ensure accurate control.
-- Saturation:
+- _Saturation_:
     To prevent excessive control signals, consider implementing saturation limits.
-- Integration Windup:
+- _Integration Windup_:
     To avoid integral windup, you can limit the integral term or use anti-windup
     techniques.
     get_current_angles() is a placeholder for codrone_edu equivalent function
     set_desired_angles() should translate the control outputs into appropriate
     commands for codrone_edu methods
-- Noise Filtering:
+- _Noise Filtering_:
     If the sensor measurements are noisy, you can apply filtering techniques
     (e.g., low-pass filter) to reduce noise.
-- Real-World Considerations:
-    Real-world factors like wind, air resistance, and motor dynamics can affect the drone's behavior. You may need to adjust the PID gains and control strategy to compensate for these factors.
+- _Real-World Considerations_:
+    Real-world factors like wind, air resistance, and motor dynamics can affect the drone's behavior. You may need to adjust the PID gains and control strategy to compensate for these factors. Fortunately, these factors do not have to be considered for the present use cases.
 
 #### Usage
 The does not require any command line parameters. The following functions are performed:
@@ -56,4 +56,4 @@ The initial values for the PID coefficients are listed below: (these are subject
 | Yaw | Z | K<sub>i</sub> | 12. |
 | Yaw | Z | K<sub>d</sub> | 0. |
 
-The dampening factor for the filter, &Alpha;, is 0.8.
+The dampening factor for the filter, H&alpha;, is 0.8.

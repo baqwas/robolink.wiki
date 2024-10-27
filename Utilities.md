@@ -44,8 +44,16 @@ The does not require any command line parameters. The following functions are pe
 #### Parametric Tuning
 The initial values for the PID coefficients are listed below: (these are subject to change during testing after this page has been written)
 
-| Attitude | Coefficient | Value |
-|----------|-------------|-------|
-| Pitch | K<sub>p</sub> | 0.6 |
-| Pitch | K<sub>i</sub> | 3.5 |
-| Pitch | K<sub>d</sub> | 0.03 |
+| Attitude | Axis | Coefficient | Value |
+|----------|------|-------------|-------|
+| Pitch | Y | K<sub>p</sub> | 0.6 |
+| Pitch | Y | K<sub>i</sub> | 3.5 |
+| Pitch | Y | K<sub>d</sub> | 0.03 |
+| Roll | X | K<sub>p</sub> | 0.6 |
+| Roll | X | K<sub>i</sub> | 3.5 |
+| Roll | X | K<sub>d</sub> | 0.03 |
+| Yaw | Z | K<sub>p</sub> | 2. |
+| Yaw | Z | K<sub>i</sub> | 12. |
+| Yaw | Z | K<sub>d</sub> | 0. |
+
+The dampening factor for the filter, &Alpha;, is 0.8.

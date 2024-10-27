@@ -57,3 +57,12 @@ The initial values for the PID coefficients are listed below: (these are subject
 |  |  | K<sub>d</sub> | 0. |
 
 The dampening factor for the filter, &alpha;, is 0.8.
+
+##### Tuning PID Coefficients
+###### Proportional
+The K<sub>p</sub> value applies a correction factor that is a directly proportional to the error value. However, using a high K<sub>p</sub> value will produce overcorrections, resulting in rapid oscillations for the motors.
+###### Integral
+The K<sub>i</sub> value prevents drifting of the drone by applying the sum of previous errors. A large K<sub>i</sub> value will cause the drone to be unresponsive to the errors. The response will be very slow in correcting the errors.
+
+###### Derivative
+The K<sub>d</sub> value reduces the oscillations caused by higher K<sub>p</sub> values. A high K<sub>d</sub> value will induce motor vibrations.

@@ -56,4 +56,4 @@ The initial values for the PID coefficients are listed below: (these are subject
 | Yaw | Z | K<sub>i</sub> | 12. |
 | Yaw | Z | K<sub>d</sub> | 0. |
 
-The dampening factor for the filter, H&alpha;, is 0.8.
+The dampening factor for the filter, &alpha;, is 0.8.

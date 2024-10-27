@@ -4,6 +4,7 @@ The following scripts serve as test examples for the individual facets of flight
 
 ### testPID
 _testPID.py_ 
+
 This script is a simple implementation of PID Control technique applied to maintain a stable hover altitude. The key points are:
 - Tuning the PID Gains:
   The K<sub>p</sub>, K<sub>i</sub>, and K<sub>d</sub> gains need to be tuned carefully to achieve stable and responsive control.
@@ -22,3 +23,29 @@ This script is a simple implementation of PID Control technique applied to maint
     (e.g., low-pass filter) to reduce noise.
 - Real-World Considerations:
     Real-world factors like wind, air resistance, and motor dynamics can affect the drone's behavior. You may need to adjust the PID gains and control strategy to compensate for these factors.
+
+#### Usage
+The does not require any command line parameters. The following functions are performed:
+- Pair drone to controller
+- Takeoff
+- Indefinitely maintain stable pitch, roll and yaw angles
+- Exit the control loop by pressing the [Esc] key
+- Land the drone
+- Close the session
+
+#### Internal Helper Functions
+- PIDController class
+ - calculate_output
+- get_current_angles
+- clamp
+- set_desired_power
+- low_pass_filter
+
+#### Parametric Tuning
+The initial values for the PID coefficients are listed below: (these are subject to change during testing after this page has been written)
+
+| Attitude | Coefficient | Value |
+|----------|-------------|-------|
+| Pitch | K<sub>p</sub> | 0.6 |
+| Pitch | K<sub>i</sub> | 3.5 |
+| Pitch | K<sub>d</sub> | 0.03 |

@@ -82,3 +82,7 @@ In this example, the drone flies forward. If it detects an obstacle based on dis
 ## Range Below
 _rangeabove.py_
 This example uses the sensor at the bottom of the drone to report the current height. It is generally advisable to obtain the initial value before take off for reference purposes.
+
+## Pressure Altitude
+_pressurealtitude.py_
+The height of the drone can be estimated from the barometric pressure. The initial pressure for a relative elevation of 0 is set. Thereafter, the data from the pressure sensor is applied to estimate the height of the drone even when the drone is not flying.

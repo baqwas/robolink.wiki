@@ -5,7 +5,7 @@ The following scripts serve as test examples for the individual facets of flight
 ### testPID
 _testPID.py_ 
 
-This script is a simple implementation of PID Control technique applied to maintain a stable hover altitude. The key points are:
+This script is a simple implementation of PID Control algorithm applied to maintain a stable hover altitude. The key points are:
 - _Tuning the PID Gains_:
   The K<sub>p</sub>, K<sub>i</sub>, and K<sub>d</sub> gains need to be tuned carefully to achieve stable and responsive control.
 - _Time Step_:

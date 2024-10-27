@@ -47,8 +47,8 @@ The initial values for the PID coefficients are listed below: (these are subject
 | Attitude | Axis | Coefficient | Value |
 |----------|------|-------------|-------|
 | Pitch | Y | K<sub>p</sub> | 0.6 |
-| Pitch | Y | K<sub>i</sub> | 3.5 |
-| Pitch | Y | K<sub>d</sub> | 0.03 |
+|  |  | K<sub>i</sub> | 3.5 |
+|  |  | K<sub>d</sub> | 0.03 |
 | Roll | X | K<sub>p</sub> | 0.6 |
 | Roll | X | K<sub>i</sub> | 3.5 |
 | Roll | X | K<sub>d</sub> | 0.03 |

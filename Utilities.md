@@ -50,10 +50,10 @@ The initial values for the PID coefficients are listed below: (these are subject
 |  |  | K<sub>i</sub> | 3.5 |
 |  |  | K<sub>d</sub> | 0.03 |
 | Roll | X | K<sub>p</sub> | 0.6 |
-| Roll | X | K<sub>i</sub> | 3.5 |
-| Roll | X | K<sub>d</sub> | 0.03 |
+|  |  | K<sub>i</sub> | 3.5 |
+|  |  | K<sub>d</sub> | 0.03 |
 | Yaw | Z | K<sub>p</sub> | 2. |
-| Yaw | Z | K<sub>i</sub> | 12. |
-| Yaw | Z | K<sub>d</sub> | 0. |
+|  |  | K<sub>i</sub> | 12. |
+|  |  | K<sub>d</sub> | 0. |
 
 The dampening factor for the filter, &alpha;, is 0.8.

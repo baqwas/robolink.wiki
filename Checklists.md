@@ -32,7 +32,7 @@ There are two checklists that must be completed prior to a match:
 - Propeller not spinning
 - Broken motor
 - Firmware update
-# Flight Clearance Inspection
+# [Flight Clearance Inspection](https://recf.org/documents/2024/09/flight-clearance-inspection-aerial-drone-competition.pdf/)
 - <G2>: The Aerial Drone Competition is a Student Centered Program and the programming code for the Autonomous Flight Mission was developed by students on this team
 - <D1,D2>: All Drones used during Competition are an unmodified CoDrone EDU, CoDrone EDU JROTC edition, or a Parrot Mambo
 - <D3>: Replacement motors, propellers, and/or frames have been replaced with identical parts from the original manufacturer

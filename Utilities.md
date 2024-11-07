@@ -1,8 +1,10 @@
 ## PID Controller
 The following scripts serve as test examples for the individual facets of flight control:
-* testPID
+* [testPID](#testPID)
+* [Move Delta XY](#MoveDeltaXY)
 
-### testPID
+### <a id="testPID">testPID</a>
+
 _testPID.py_ 
 
 This script is a simple implementation of PID Control algorithm applied to maintain a stable hover altitude. The key points are:
@@ -67,7 +69,7 @@ The K<sub>i</sub> value prevents drifting of the drone by applying the sum of pr
 ###### Derivative
 The K<sub>d</sub> value reduces the oscillations caused by higher K<sub>p</sub> values. A high K<sub>d</sub> value will induce motor vibrations.
 
-### Move Delta XY
+### <a id="MoveDeltaXY">Move Delta XY</a>
 _move_delta_xy.py_ 
 
 #### Purpose

@@ -86,7 +86,7 @@ move_delta_xy(50., 0., 0.5, 0.1, 0.01, True)
 
 #### Description
 A very simple PID controller is used to set movement based on the calculated roll value for movement along x-axis and the pitch value along y-axis. There is no input to change the yaw value for the z-axis.  
-```latex
+
 \begin{equation}  
 u(t) = K_p e(t) + K_i \int_{0}^{t} e(\tau) d\tau + K_d \frac{d}{dt}e(t)  
 \end{equation}

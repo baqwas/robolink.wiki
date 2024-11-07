@@ -66,3 +66,40 @@ The K<sub>i</sub> value prevents drifting of the drone by applying the sum of pr
 
 ###### Derivative
 The K<sub>d</sub> value reduces the oscillations caused by higher K<sub>p</sub> values. A high K<sub>d</sub> value will induce motor vibrations.
+
+### Move Delta XY
+_move_delta_xy.py_ 
+
+#### Purpose
+Move the drone in a lateral plane in x and y axes without any input data for z axis movement
+
+#### Parameters
+* target_flow_x: distance to move in x-axis, cm unless otherwise specified
+* target_flow_y: distance to move in y-axis, cm unless otherwise specified
+* Kp: Proportional controller coefficient
+* Ki: Integral controller coefficient
+* Kd: Derivative controller coefficient
+* landing: True to land drone after move, False do not land drone after move
+
+#### Usage
+move_delta_xy(50., 0., 0.5, 0.1, 0.01, True)
+
+#### Description
+A very simple PID controller is used to set movement based on the calculated roll value for movement along x-axis and the pitch value along y-axis. There is no input to change the yaw value for the z-axis.
+
+\begin{equation}
+u(t) = K_p e(t) + K_i \int_{0}^{t} e(\tau) d\tau + K_d \frac{d}{dt}e(t)
+\end{equation}
+
+#### Library functions
+    _Drone_ - instantiate an entity object for the drone
+    _pair()_ - connects controller with the program. One can also set a specific USB port name.
+    _reset_sensor()_ - reset the gyro angles back to zero for roll, pitch, and yaw
+    _set_initial_pressure()_ - saves an initial pressure reading to the drone
+    _takeoff()_ - takeoff to an average height of 80 centimeters and hover
+    _get_position_data()_ - returns a list of position data for the drone
+    _set_roll(x)_ - set the roll variable. Once you set roll, you have to use move() to actually execute the movement.
+    _set_pitch(y)_ - set the pitch variable. Once you set pitch, you have to use move() to actually execute the movement.
+    _move()_ - move the drone based on the set flight variables (set_pitch, set_roll, etc)
+    _land()_ - stop all commands, hover, and make a soft landing where it is
+    _close()_
